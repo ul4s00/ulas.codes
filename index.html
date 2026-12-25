@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kadir Ulaş Eski</title>
+<meta name="description" content="Görsel iletişim tasarımcısı Kadir Ulaş Eski'nin portfolyosu: Aizanoi 3B rekonstrüksiyonu, Kabin, Ters Yerçekimi, Kotia ve görsel kimlik işleri.">
+<link rel="canonical" href="https://ulas.codes/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ulas.codes/">
+<meta property="og:title" content="Kadir Ulaş Eski">
+<meta property="og:description" content="Tasarlıyorum, modelliyorum, kodluyorum.">
+<meta property="og:image" content="https://ulas.codes/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/tilki.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/tilki.webp">
+<style>
+:root{color-scheme:dark;--fox:#f3541b;--navy:#142034;--slate:#414d5b;--mist:#bcc3cb;--paper:#f6f6f4;
+  --x:max(5vw,20px);--y:clamp(64px,9vw,136px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;color:#fff;font:17px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(44px,6.4vw,104px)}
+h2{font-size:clamp(40px,5.6vw,84px)}
+p{max-width:60ch;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--fox);outline-offset:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:#fff;color:#000;padding:12px}
+
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:10px var(--x);background:#000}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:700;text-decoration:none}
+.brand img{height:36px;width:auto}
+nav{display:flex;gap:clamp(14px,2.4vw,32px)}
+nav a{display:flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none}
+nav a:hover{color:var(--fox)}
+
+.hero{position:relative;min-height:min(calc(100svh - 64px),900px);display:grid;align-items:center;overflow:hidden}
+.hero>img{position:absolute;left:-7vw;bottom:0;width:min(74vw,1350px);max-width:none}
+.hero>div{position:relative;margin-left:auto;width:min(46vw,760px);padding:48px var(--x) 48px 0}
+.hero p{margin-top:28px;font-size:clamp(18px,1.5vw,22px);color:var(--mist);max-width:36ch}
+
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.links a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;background:var(--fox);color:#000;font-weight:700;font-size:16px;text-decoration:none}
+.links a+a{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.links a:hover{background:#fff;color:#000;box-shadow:none}
+
+section{padding:var(--y) var(--x)}
+.lead{font-size:clamp(19px,1.7vw,24px);line-height:1.45;margin-top:22px}
+.tech{margin-top:24px;font-size:15px;opacity:.8}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+section p+p:not(.tech){margin-top:16px}
+
+/* Aizanoi */
+.aiz{padding:0}
+.aiz .wide{position:relative}
+.aiz .wide img{width:100%;height:min(88svh,56.25vw);min-height:420px;object-fit:cover}
+.aiz .wide h2{position:absolute;left:var(--x);top:clamp(28px,5vw,72px);font-size:clamp(56px,11vw,180px)}
+.aiz .txt{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);padding:clamp(40px,6vw,88px) var(--x)}
+.aiz .txt .lead{margin-top:0}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-content:start}
+dt{font-size:15px;color:var(--mist)}
+dd{font-size:clamp(28px,3vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1.15}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.grid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+figcaption{padding:10px var(--x) 28px 20px;font-size:15px;color:var(--mist)}
+
+.kabin{background:#14181d}
+.kabin .screen{border-radius:14px;border:10px solid #050607;outline:1px solid #39414a;width:100%}
+
+.oyun{background:#06323e;padding-block:0;overflow:hidden}
+.oyun .two{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:stretch}
+.oyun .t{align-self:center;padding-block:var(--y)}
+.oyun img{height:100%;max-height:860px;width:100%;object-fit:cover;object-position:50% 32%}
+
+.kotia{background:#e3f86b;color:#1c1f56}
+.kotia .two{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.kotia img{width:min(100%,340px);margin:auto;border-radius:38px;border:9px solid #1c1f56}
+.kotia .links a{background:#1c1f56;color:#fff}.kotia .links a+a{background:none;color:inherit}
+
+.studio{background:#000}
+.studio img{width:100%;border:1px solid #333}
+
+.kimlik{background:var(--paper);color:var(--navy)}
+.kimlik .mark{display:grid;place-items:center}
+.kimlik .mark img{width:min(74%,420px)}
+.pal{display:flex;margin:clamp(40px,6vw,88px) calc(var(--x)*-1) calc(var(--y)*-1);padding:0;list-style:none}
+.pal li{flex:1;min-height:150px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;font-size:14px;line-height:1.35}
+.pal li:first-child{flex:2;padding-left:var(--x)}
+.pal b{font-size:15px}
+
+.ben{background:#000}
+.ben h2{max-width:16ch}
+.ben .two{align-items:start}
+
+.son{background:var(--fox);color:#000}
+.son .links a{background:#000;color:#fff}.son .links a:hover{background:#fff;color:#000}
+.son :focus-visible{outline-color:#000}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px var(--x);background:var(--fox);color:#000;font-size:15px;border-top:1px solid #0004}
+
+@media(max-width:820px){
+  .hero{display:block;min-height:0}
+  .hero>div{width:auto;padding:40px var(--x) 56px}
+  .hero>img{position:static;width:128vw;margin:-6vw 0 0 -7vw}
+  .two,.aiz .txt,.oyun .two,.kotia .two{grid-template-columns:minmax(0,1fr)}
+  .oyun .t{padding-bottom:0}
+  .oyun img{height:auto;max-height:none;aspect-ratio:1/1.15;margin-inline:calc(var(--x)*-1);width:100vw;max-width:none}
+  .aiz .wide img{min-height:62svh}
+  .pal{flex-wrap:wrap}.pal li{flex:1 0 50%;min-height:110px}.pal li:first-child{flex:1 0 100%;padding-left:20px}
+}
+@media(max-width:560px){
+  .brand span{display:none}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .kabin .screen{border-width:5px;border-radius:9px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#isler">İçeriğe geç</a>
+<header>
+  <a class="brand" href="#"><img src="img/tilki.svg" alt="" width="31" height="36"><span>Kadir Ulaş Eski</span></a>
+  <nav aria-label="Ana menü"><a href="#isler">İşler</a><a href="#hakkimda">Hakkımda</a><a href="#iletisim">İletişim</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <img src="img/tilki.webp" alt="Siyah zemin üzerinde, sağa bakan kızıl tilki" width="1536" height="1024">
+  <div>
+    <h1>Bir çizgiyi silince ne kalır?</h1>
+    <p>Bakış kalır. Ben Ulaş, görsel iletişim tasarımcısıyım. Tasarlıyorum, modelliyorum, kodluyorum.</p>
+    <div class="links"><a href="#isler">İşlere bak</a></div>
+  </div>
+</div>
+
+<section class="aiz" id="isler">
+  <div class="wide">
+    <img src="img/aizanoi-gece.webp" alt="Aizanoi tiyatrosunun gece meşalelerle aydınlanmış sahne cephesi, 3B render" width="1920" height="1080">
+    <h2>Aizanoi</h2>
+  </div>
+  <div class="txt">
+    <div>
+      <p class="lead">Kütahya Çavdarhisar'da tiyatro ile stadion aynı sahne binasını paylaşıyor. Tez projemde bu iki yapıyı MS 180 dolaylarındaki hâliyle tek bir 3B modelde yeniden kuruyorum.</p>
+      <p>Mimariyi kazı yayınlarındaki ölçülere ve levhalara göre modelledim. Neyin belgeli, neyin yorum olduğu ayrıca renkle gösteriliyor. Aynı modelden sinematik bir film, 360 derece tur, telefonda gezilen bir VR sahnesi ve projenin görsel kimliği çıktı.</p>
+      <p class="tech">Blender, Unity, Python. TÜBİTAK 2209-A araştırma önerisi, Kütahya Dumlupınar Üniversitesi Güzel Sanatlar Fakültesi.</p>
+    </div>
+    <dl>
+      <div><dt>Stadion uzunluğu</dt><dd>215 m</dd></div>
+      <div><dt>Orkestra çapı</dt><dd>28 m</dd></div>
+      <div><dt>Tiyatro cephesi</dt><dd>25,6 m</dd></div>
+      <div><dt>Film</dt><dd>64 sn</dd></div>
+    </dl>
+  </div>
+  <div class="grid">
+    <figure><img loading="lazy" src="img/aizanoi-hava.webp" alt="Tiyatro ve stadionun havadan görünümü" width="1400" height="788"><figcaption>Tiyatro ve stadion, güneyden</figcaption></figure>
+    <figure><img loading="lazy" src="img/aizanoi-kanit.webp" alt="Sahne cephesinin kanıt düzeyine göre renklendirilmiş görünümü" width="1200" height="750"><figcaption>Kanıt düzeyine göre renklendirilmiş cephe</figcaption></figure>
+    <figure><img loading="lazy" src="img/aizanoi-baslik.webp" alt="Sütun başlıkları ve boyalı tavan kasetleri" width="1200" height="675"><figcaption>Sütun başlıkları ve tavan kasetleri</figcaption></figure>
+    <figure><img loading="lazy" src="img/aizanoi-kosucular.webp" alt="Stadionda koşan atletler" width="1200" height="675"><figcaption>Stadionda koşucular</figcaption></figure>
+  </div>
+</section>
+
+<section class="kabin">
+  <div class="two">
+    <div>
+      <h2>Kabin</h2>
+      <p class="lead">2014 Nissan Juke için sıfırdan tasarladığım araç multimedya sistemi.</p>
+      <p>Hız, motor ve yakıt verilerini okuyor, arıza kodlarını Türkçe açıklıyor, bakımları takip ediyor. Araç hareket edince dikkat dağıtan her şey kilitleniyor. Araca yalnızca okuma komutu gidiyor. Şu an simülasyon verisiyle çalışan bir prototip.</p>
+      <p class="tech">TypeScript, Vite, Node.js, Android köprüsü, iPhone için eşlik uygulaması</p>
+      <div class="links"><a href="https://github.com/ul4s00/kabin">Kodu gör</a></div>
+    </div>
+    <img class="screen" loading="lazy" src="img/kabin.webp" alt="Kabin ana ekranı: hız, 3B araç, medya, navigasyon ve motor kartları" width="1600" height="900">
+  </div>
+</section>
+
+<section class="oyun">
+  <div class="two">
+    <div class="t">
+      <h2>Ters Yerçekimi</h2>
+      <p class="lead">Ekrana dokun, robotun yerçekimi ters dönsün.</p>
+      <p>Gemisi düşen küçük bir robotun dört gezegende yıldız parçası topladığı, tek parmakla oynanan mobil oyun. 20 bölümü ve sonsuz modu var. Zorluk dengesini, bölümleri farklı tepki süreleriyle oynayan bir bota ölçtürüyorum.</p>
+      <p class="tech">Phaser 3, TypeScript, Capacitor</p>
+      <div class="links"><a href="https://github.com/ul4s00/robot-ters-yercekimi">Kodu gör</a></div>
+    </div>
+    <img loading="lazy" src="img/robot.webp" alt="Ters Yerçekimi açılış ekranı: mağarada yıldıza uzanan robot" width="720" height="1280">
+  </div>
+</section>
+
+<section class="kotia">
+  <div class="two">
+    <img loading="lazy" src="img/kotia.webp" alt="Kotia keşfet ekranı: müsait arkadaşlar, kahve buluşması ve şehir etkinlikleri" width="780" height="1688">
+    <div>
+      <h2>Kotia</h2>
+      <p class="lead">Kütahya'da kahveye, atölyeye ya da rotaya birlikte gidecek birini bulduran sosyal keşif uygulaması.</p>
+      <p>Buluşma aç, kulübe katıl, puan topla, puanını yerel mekânlarda kupona çevir. 17 ekranlık akış iOS, Android ve web'de çalışıyor. Ekrandaki kişiler ve buluşmalar örnek.</p>
+      <p class="tech">React Native, Expo</p>
+      <div class="links"><a href="https://ul4s00.github.io/kotia-app/">Tarayıcıda dene</a><a href="https://github.com/ul4s00/kotia-app">Kodu gör</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="studio">
+  <div class="two">
+    <div>
+      <h2>Salva Studio</h2>
+      <p class="lead">Kütahya'daki yaratıcı stüdyo için web sitesi.</p>
+      <p>Dijital medya, fotoğraf ve marka kimliği işlerini öne çıkaran, eş yükselti çizgilerinden yola çıkan koyu bir arayüz.</p>
+      <p class="tech">HTML, CSS</p>
+      <div class="links"><a href="https://salvastudio.co/">Siteyi aç</a></div>
+    </div>
+    <img loading="lazy" src="img/salva.webp" alt="Stüdyo sitesinin açılış ekranı" width="1440" height="900">
+  </div>
+</section>
+
+<section class="kimlik">
+  <div class="two">
+    <div class="mark"><img loading="lazy" src="img/tilki.svg" alt="Tilki amblemi" width="420" height="494"></div>
+    <div>
+      <h2>Kişisel görsel kimlik</h2>
+      <p class="lead">İlk eskizlerde tilki profilini K harfinin içine yerleştirdim.</p>
+      <p>Küçük boyutlarda göz çizgisini koruyabilmek için amblemi harften ayırdım. Son biçimde bakışın yönünü iki çizgi arasındaki boşluk belirliyor. Turuncu, tilkinin kürkünden geliyor.</p>
+    </div>
+  </div>
+  <ul class="pal">
+    <li style="background:#f3541b;color:#000"><b>Tilki turuncusu</b>#F3541B</li>
+    <li style="background:#142034;color:#fff"><b>Gece laciverti</b>#142034</li>
+    <li style="background:#414d5b;color:#fff"><b>Arduvaz</b>#414D5B</li>
+    <li style="background:#bcc3cb;color:#142034"><b>Sis grisi</b>#BCC3CB</li>
+    <li style="background:#f6f6f4;color:#142034"><b>Kırık beyaz</b>#F6F6F4</li>
+  </ul>
+</section>
+
+<section class="ben" id="hakkimda">
+  <div class="two">
+    <h2>Gözlemle başlar, denemeyle gelişir.</h2>
+    <div>
+      <p class="lead" style="margin-top:0">Görsel kimlik ve yayın tasarımı üzerine çalışıyorum. Arkeolojik verilerin üç boyutlu modelleme ve sanal gerçeklikle nasıl aktarılabileceğini araştırıyorum.</p>
+      <p>Kütahya Dumlupınar Üniversitesi Güzel Sanatlar Fakültesi'ndeyim. Tasarladığım şeyin çalıştığını görmeyi sevdiğim için uygulama ve oyun da geliştiriyorum.</p>
+    </div>
+  </div>
+</section>
+
+<section class="son" id="iletisim">
+  <h2>Birlikte bir şey yapalım.</h2>
+  <div class="links"><a href="https://github.com/ul4s00">GitHub: ul4s00</a></div>
+</section>
+</main>
+<footer><span>Kadir Ulaş Eski, 2026</span><span>ulas.codes</span></footer>
+</body>
+</html>
